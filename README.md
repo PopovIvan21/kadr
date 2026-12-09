@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/PopovIvan21/kadr/releases/latest/download/Kadr-win.zip"><b>⬇ Download for Windows</b></a>
+  <a href="https://github.com/PopovIvan21/kadr/releases/download/v2.1.3/Kadr-2.1-windows.zip"><b>⬇ Download for Windows</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/PopovIvan21/kadr/releases/latest/download/Kadr.dmg"><b>⬇ Download for Mac</b></a>
   &nbsp;·&nbsp;
@@ -67,7 +67,7 @@ Frame generation makes motion smoother; it doesn't make the game itself run fast
 
 ## Install
 
-**Windows** — unzip `Kadr-win.zip` and run `Kadr.exe`. Kadr isn't code-signed yet, so Windows may show “Windows protected your PC”: click **More info → Run anyway**.
+**Windows** — unzip `Kadr-2.1-windows.zip` and run `Kadr.exe`. Kadr isn't code-signed yet, so Windows may show “Windows protected your PC”: click **More info → Run anyway**.
 
 **Mac** — open `Kadr.dmg` and drag Kadr to Applications. First launch: **System Settings → Privacy & Security → Open Anyway**. Allow **camera** and **microphone** — that's how macOS lets apps read the capture card.
 
@@ -85,7 +85,7 @@ This repository holds release files only. Every release lists SHA-256 checksums.
 
 **Твоя консоль — на экране ПК или Mac, и плавнее.** PS5, Xbox и Switch через любую USB-карту захвата: генерация кадров до ×4, HDR и стрим без OBS.
 
-**[⬇ Скачать для Windows](https://github.com/PopovIvan21/kadr/releases/latest/download/Kadr-win.zip)** · **[⬇ Скачать для Mac](https://github.com/PopovIvan21/kadr/releases/latest/download/Kadr.dmg)** · [Сайт](https://playkadr.pages.dev/ru/)
+**[⬇ Скачать для Windows](https://github.com/PopovIvan21/kadr/releases/download/v2.1.3/Kadr-2.1-windows.zip)** · **[⬇ Скачать для Mac](https://github.com/PopovIvan21/kadr/releases/latest/download/Kadr.dmg)** · [Сайт](https://playkadr.pages.dev/ru/)
 
 - 🎞 **Генерация кадров** — 30 → 60, 90 или 120 к/с: **RIFE ×2 / ×3 / ×4** на любой видеокарте с DirectX 12, **NVIDIA DLSS Frame Generation** на RTX 40/50, дорисовка кадров Apple на Mac. С G-Sync / FreeSync каждый кадр выходит точно вовремя.
 - ☀️ **HDR для SDR-игр** — **HDR+** усиливает только настоящие источники света, интерфейс не трогает. На NVIDIA RTX можно выбрать **RTX HDR** с настройкой яркости, бликов, контрастности и насыщенности. HDR10 с карты показывается как есть.
@@ -97,7 +97,7 @@ This repository holds release files only. Every release lists SHA-256 checksums.
 
 ### Установка
 
-**Windows** — распакуйте `Kadr-win.zip` и запустите `Kadr.exe`. Программа пока не подписана, Windows может показать «Система Windows защитила ваш компьютер»: **Подробнее → Выполнить в любом случае**.
+**Windows** — распакуйте `Kadr-2.1-windows.zip` и запустите `Kadr.exe`. Программа пока не подписана, Windows может показать «Система Windows защитила ваш компьютер»: **Подробнее → Выполнить в любом случае**.
 
 **Mac** — откройте `Kadr.dmg` и перетащите Kadr в «Программы». Первый запуск: **Системные настройки → Конфиденциальность и безопасность → Всё равно открыть**. Разрешите **камеру** и **микрофон** — так macOS даёт доступ к карте захвата.
 
