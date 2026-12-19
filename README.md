@@ -14,7 +14,7 @@
   <a href="https://github.com/PopovIvan21/kadr/releases"><img src="https://img.shields.io/github/downloads/PopovIvan21/kadr/total?label=downloads&color=2ea44f" alt="Downloads"></a>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4" alt="Windows 10/11">
   <img src="https://img.shields.io/badge/macOS-14%2B%20%C2%B7%20Apple%20Silicon-555" alt="macOS 14+">
-  <img src="https://img.shields.io/badge/beta-free%20until%20Dec%2019%2C%202026-orange" alt="Free beta">
+  <img src="https://img.shields.io/badge/Kadr%20Pro-%249.99%20%C2%B7%20499%20%E2%82%BD-orange" alt="Kadr Pro">
 </p>
 
 <p align="center">
@@ -36,13 +36,13 @@ https://github.com/user-attachments/assets/1e364a1c-a664-4534-aa49-ef06b71a3cfa
 - **Consoles:** PS5, PS5 Pro, Xbox Series X|S, Nintendo Switch 2, PS4, anything with HDMI.
 - **Capture cards:** any USB (UVC) card: Elgato Cam Link 4K, HD60 X, 4K X, AVerMedia, ASUS TUF CU4K30, UGREEN, cheap MS2130 cards.
 - **Latency, capture card to screen** (measured): Windows about 40 ms with frame generation (RTX 5070 Ti + CU4K30); Mac 41 ms without frame generation and 55 to 65 ms with it (MacBook Pro M4 + CU4K30).
-- **Price:** free on Mac and Windows with no time limit. Kadr Pro is an optional one-time purchase ($9.99 / 499 ₽), one key for both systems. During the beta every Pro feature is free.
+- **Price:** free on Mac and Windows with no time limit. Kadr Pro is an optional one-time purchase ($9.99 / 499 ₽), one key for both systems. [Buy Kadr Pro](https://playkadr.pages.dev/pro/).
 
 ## Features
 
 | | |
 |---|---|
-| 🎞 **Frame generation** | 30 → 60, 90 or 120 fps. **RIFE ×2 / ×3 / ×4** on any DirectX 12 GPU, **NVIDIA DLSS Frame Generation** on RTX 40/50, Apple frame interpolation on Mac. Even pacing; with G-Sync / FreeSync every frame lands right on time. |
+| 🎞 **Frame generation** | 30 → 60, 90 or 120 fps. **RIFE ×2 / ×3 / ×4** on any DirectX 12 GPU, **NVIDIA Maxine** frame generation on RTX, Apple frame interpolation on Mac. Even pacing; with G-Sync / FreeSync every frame lands right on time. |
 | ☀️ **HDR for SDR games** | **AI Super HDR** lifts the whole scene like RTX HDR, lamps and fire more than the rest, and holds text and icons back. On NVIDIA RTX you can pick **RTX HDR** instead. HDR10 from the card is shown as is. |
 | 🔍 **Upscaling** | Capture in 1080p, watch sharp on a 1440p or 4K screen: **AMD FSR 1, NVIDIA Image Scaling, Snapdragon GSR** on Windows, **MetalFX** on Mac. |
 | 🔴 **Record & stream, no OBS** | Record in 1080p or 4K, go live on Twitch, YouTube or any RTMP server. Webcam, mic, Twitch chat and scenes are built in, and the generated frames go to your viewers too. Syphon output to OBS on Mac. |
@@ -87,7 +87,7 @@ Any UVC card with USB 3 works. A cheap 1080p60 card is enough for frame generati
 |---|---|---|
 | **System** | Windows 10 / 11 | macOS 14 Sonoma or later |
 | **Watching the card** | GPU with DirectX 11 | any Mac |
-| **Frame generation** | GPU with DirectX 12 (tested on GeForce RTX 5070 Ti); DLSS FG on RTX 40/50 | Apple Silicon, macOS 15.4+ |
+| **Frame generation** | GPU with DirectX 12 (tested on GeForce RTX 5070 Ti) | Apple Silicon, macOS 15.4+ |
 | **Capture card** | any USB (UVC) card, tested on ASUS TUF CU4K30 | same |
 
 ## Install
@@ -112,7 +112,7 @@ This repository holds release files only. Every release lists SHA-256 checksums.
 
 **[⬇ Скачать для Windows](https://github.com/PopovIvan21/kadr/releases/latest/download/Kadr-win.zip)** · **[⬇ Скачать для Mac](https://github.com/PopovIvan21/kadr/releases/latest/download/Kadr.dmg)** · [Сайт](https://playkadr.pages.dev/ru/)
 
-- 🎞 **Генерация кадров:** 30 → 60, 90 или 120 к/с. **RIFE ×2 / ×3 / ×4** на любой видеокарте с DirectX 12, **NVIDIA DLSS Frame Generation** на RTX 40/50, дорисовка кадров Apple на Mac (M1–M5, macOS 15.4+).
+- 🎞 **Генерация кадров:** 30 → 60, 90 или 120 к/с. **RIFE ×2 / ×3 / ×4** на любой видеокарте с DirectX 12, **NVIDIA Maxine** на RTX, дорисовка кадров Apple на Mac (M1–M5, macOS 15.4+).
 - ☀️ **HDR для SDR-игр:** **AI Super HDR** поднимает всю сцену, как RTX HDR, текст и значки не пересвечивает. На NVIDIA RTX можно выбрать **RTX HDR**. HDR10 с карты показывается как есть.
 - 🔍 **Апскейл:** захват в 1080p, чёткая картинка на 1440p и 4K: **AMD FSR 1, NVIDIA Image Scaling, Snapdragon GSR** на Windows, **MetalFX** на Mac.
 - 🔴 **Запись и стрим без OBS:** запись в 1080p или 4K, эфир на Twitch, YouTube и RTMP; веб-камера, микрофон, чат Twitch и сцены встроены.
@@ -120,7 +120,7 @@ This repository holds release files only. Every release lists SHA-256 checksums.
 
 **Задержка от карты до экрана (замеры):** Windows около 40 мс с генерацией кадров (RTX 5070 Ti + CU4K30); Mac 41 мс без генерации и 55–65 мс с ней (MacBook Pro M4 + CU4K30).
 
-**Цена:** бесплатно на Mac и Windows без ограничения по времени. Kadr Pro: разовая покупка (499 ₽ / $9.99), один ключ на обе системы. В бете все функции Pro бесплатны.
+**Цена:** бесплатно на Mac и Windows без ограничения по времени. Kadr Pro: разовая покупка (499 ₽ / $9.99), один ключ на обе системы. [Купить Kadr Pro](https://playkadr.pages.dev/ru/pro/).
 
 ### Вопросы
 
@@ -146,4 +146,4 @@ This repository holds release files only. Every release lists SHA-256 checksums.
 
 ---
 
-<sub>NVIDIA, GeForce RTX, DLSS and RTX HDR are trademarks of NVIDIA Corporation. Kadr uses NVIDIA DLSS Frame Generation via NVIDIA Streamline. RIFE (MIT), AMD FSR 1 (MIT), NVIDIA Image Scaling (MIT), Snapdragon Game Super Resolution (BSD-3-Clause). Full licenses are included in every download.</sub>
+<sub>NVIDIA, GeForce RTX, Maxine and RTX HDR are trademarks of NVIDIA Corporation. RIFE (MIT), AMD FSR 1 (MIT), NVIDIA Image Scaling (MIT), Snapdragon Game Super Resolution (BSD-3-Clause). Full licenses are included in every download.</sub>
