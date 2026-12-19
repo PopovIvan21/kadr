@@ -42,7 +42,7 @@ https://github.com/user-attachments/assets/1e364a1c-a664-4534-aa49-ef06b71a3cfa
 
 | | |
 |---|---|
-| 🎞 **Frame generation** | 30 → 60, 90 or 120 fps. **RIFE ×2 / ×3 / ×4** on any DirectX 12 GPU, **NVIDIA Maxine** frame generation on RTX, Apple frame interpolation on Mac. Even pacing; with G-Sync / FreeSync every frame lands right on time. |
+| 🎞 **Frame generation** | 30 → 60, 90 or 120 fps. **RIFE ×2 / ×3 / ×4** on any DirectX 12 GPU, **NVIDIA DLSS Frame Generation** on RTX 40/50, Apple frame interpolation on Mac. Even pacing; with G-Sync / FreeSync every frame lands right on time. |
 | ☀️ **HDR for SDR games** | **AI Super HDR** lifts the whole scene like RTX HDR, lamps and fire more than the rest, and holds text and icons back. On NVIDIA RTX you can pick **RTX HDR** instead. HDR10 from the card is shown as is. |
 | 🔍 **Upscaling** | Capture in 1080p, watch sharp on a 1440p or 4K screen: **AMD FSR 1, NVIDIA Image Scaling, Snapdragon GSR** on Windows, **MetalFX** on Mac. |
 | 🔴 **Record & stream, no OBS** | Record in 1080p or 4K, go live on Twitch, YouTube or any RTMP server. Webcam, mic, Twitch chat and scenes are built in, and the generated frames go to your viewers too. Syphon output to OBS on Mac. |
@@ -87,7 +87,7 @@ Any UVC card with USB 3 works. A cheap 1080p60 card is enough for frame generati
 |---|---|---|
 | **System** | Windows 10 / 11 | macOS 14 Sonoma or later |
 | **Watching the card** | GPU with DirectX 11 | any Mac |
-| **Frame generation** | GPU with DirectX 12 (tested on GeForce RTX 5070 Ti) | Apple Silicon, macOS 15.4+ |
+| **Frame generation** | GPU with DirectX 12 (tested on GeForce RTX 5070 Ti); DLSS FG on RTX 40/50 | Apple Silicon, macOS 15.4+ |
 | **Capture card** | any USB (UVC) card, tested on ASUS TUF CU4K30 | same |
 
 ## Install
@@ -112,7 +112,7 @@ This repository holds release files only. Every release lists SHA-256 checksums.
 
 **[⬇ Скачать для Windows](https://github.com/PopovIvan21/kadr/releases/latest/download/Kadr-win.zip)** · **[⬇ Скачать для Mac](https://github.com/PopovIvan21/kadr/releases/latest/download/Kadr.dmg)** · [Сайт](https://playkadr.pages.dev/ru/)
 
-- 🎞 **Генерация кадров:** 30 → 60, 90 или 120 к/с. **RIFE ×2 / ×3 / ×4** на любой видеокарте с DirectX 12, **NVIDIA Maxine** на RTX, дорисовка кадров Apple на Mac (M1–M5, macOS 15.4+).
+- 🎞 **Генерация кадров:** 30 → 60, 90 или 120 к/с. **RIFE ×2 / ×3 / ×4** на любой видеокарте с DirectX 12, **NVIDIA DLSS Frame Generation** на RTX 40/50, дорисовка кадров Apple на Mac (M1–M5, macOS 15.4+).
 - ☀️ **HDR для SDR-игр:** **AI Super HDR** поднимает всю сцену, как RTX HDR, текст и значки не пересвечивает. На NVIDIA RTX можно выбрать **RTX HDR**. HDR10 с карты показывается как есть.
 - 🔍 **Апскейл:** захват в 1080p, чёткая картинка на 1440p и 4K: **AMD FSR 1, NVIDIA Image Scaling, Snapdragon GSR** на Windows, **MetalFX** на Mac.
 - 🔴 **Запись и стрим без OBS:** запись в 1080p или 4K, эфир на Twitch, YouTube и RTMP; веб-камера, микрофон, чат Twitch и сцены встроены.
@@ -146,4 +146,4 @@ This repository holds release files only. Every release lists SHA-256 checksums.
 
 ---
 
-<sub>NVIDIA, GeForce RTX, Maxine and RTX HDR are trademarks of NVIDIA Corporation. RIFE (MIT), AMD FSR 1 (MIT), NVIDIA Image Scaling (MIT), Snapdragon Game Super Resolution (BSD-3-Clause). Full licenses are included in every download.</sub>
+<sub>NVIDIA, GeForce RTX, DLSS and RTX HDR are trademarks of NVIDIA Corporation. Kadr uses NVIDIA DLSS Frame Generation via NVIDIA Streamline. RIFE (MIT), AMD FSR 1 (MIT), NVIDIA Image Scaling (MIT), Snapdragon Game Super Resolution (BSD-3-Clause). Full licenses are included in every download.</sub>
